@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Рядом</title>
+  <meta name="description" content="Прототип сервиса «Рядом»: мама заполняет анкету ребёнка один раз или загружает готовую из центра и отправляет специалисту по ссылке, QR-коду или в PDF.">
+  <!-- Анкеты не индексируются поисковиками (NFR-04): ссылка — передача конкретным людям, а не публикация -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta property="og:title" content="Рядом — одна анкета о ребёнке для всех специалистов">
+  <meta property="og:description" content="Заполните анкету один раз или загрузите ту, что уже есть, и отправьте специалисту по ссылке, QR-коду или в PDF.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <nav class="protomap" id="protomap" aria-label="Карта прототипа"></nav>
+  <div class="shell">
+    <div class="app" id="app">
+      <noscript><main class="screen"><h1 class="h1">Включите JavaScript</h1><p class="lead">Без него прототип не работает.</p></main></noscript>
+    </div>
+  </div>
+  <script src="vendor/qrcode.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
