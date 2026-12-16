@@ -1,0 +1,6 @@
+.hallmark/
+.codebase-memory/
+node_modules/
+.env
+data/
+test-results/
